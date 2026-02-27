@@ -1,0 +1,368 @@
+/* Общие стили - спокойные тона, удобочитаемость */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #faf9f8;
+}
+
+/* Единый стиль заголовков */
+h1, h2, h3, h4 {
+    color: #1e3c5c;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 2.2rem;
+    border-bottom: 2px solid #e7e4e0;
+    padding-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    border-left: 5px solid #9fb7c9;
+    padding-left: 1rem;
+}
+
+/* Навигация */
+.navbar {
+    background-color: #1e3c5c;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ffd966;
+    font-weight: 300;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nav-links li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    margin: 0 0.2rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    font-size: 1rem;
+}
+
+.nav-links li a:hover {
+    background-color: #2e4e6e;
+    color: white;
+}
+
+/* Основной контейнер */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+/* Главная страница (приветствие) */
+.hero {
+    background: linear-gradient(135deg, #f0f4f8 0%, #e6edf5 100%);
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    margin-bottom: 3rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.hero h1 {
+    border-bottom: none;
+    font-size: 2.5rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    color: #2c3e50;
+}
+
+.quote {
+    font-style: italic;
+    margin-top: 1.5rem;
+    padding: 1rem 2rem;
+    background-color: rgba(255,255,255,0.7);
+    border-radius: 8px;
+    border-left: 4px solid #9fb7c9;
+}
+
+/* Карточки разделов */
+.section-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.section-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #e7e4e0;
+}
+
+.section-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.section-card h3 {
+    color: #1e3c5c;
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+}
+
+.section-card p {
+    color: #5a6c7e;
+    margin-bottom: 1.2rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1e3c5c;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.btn:hover {
+    background-color: #2e5a7a;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid #1e3c5c;
+    color: #1e3c5c;
+}
+
+.btn-outline:hover {
+    background-color: #1e3c5c;
+    color: white;
+}
+
+/* Раздел классных часов (тематические подразделы) */
+.theme-section {
+    margin: 3rem 0;
+}
+
+.theme-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+    border-bottom: 2px solid #e7e4e0;
+    padding-bottom: 0.5rem;
+}
+
+.theme-tab {
+    background: none;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: all 0.2s;
+    color: #4a5f73;
+}
+
+.theme-tab.active {
+    background-color: #1e3c5c;
+    color: white;
+}
+
+.theme-tab:hover {
+    background-color: #e7e4e0;
+}
+
+.material-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid #9fb7c9;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.material-info h4 {
+    margin-bottom: 0.3rem;
+}
+
+.material-meta {
+    font-size: 0.9rem;
+    color: #6f8a9c;
+}
+
+.badge {
+    background-color: #e9f0f5;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: #1e3c5c;
+    margin-right: 0.5rem;
+}
+
+/* Медиатека */
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.media-item {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.media-item:hover {
+    transform: scale(1.02);
+}
+
+.media-preview {
+    height: 130px;
+    background-color: #d4e0e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2e4e6e;
+    font-size: 2rem;
+}
+
+.media-caption {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Форма обратной связи */
+.feedback-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 700px;
+    margin: 2rem 0;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    min-height: 120px;
+}
+
+/* Футер */
+.footer {
+    background-color: #1a2f44;
+    color: #bdc9d4;
+    padding: 3rem 0 1.5rem;
+    margin-top: 4rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid #2e4e6e;
+    font-size: 0.9rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .nav-links {
+        justify-content: center;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Хлебные крошки */
+.breadcrumbs {
+    margin-bottom: 1.5rem;
+    color: #6f8a9c;
+    font-size: 0.9rem;
+}
+.breadcrumbs a {
+    color: #1e3c5c;
+    text-decoration: none;
+}

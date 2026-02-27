@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учитель начальных классов | Историческая память</title>
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Навигация (меню сайта) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ИСТ<span>ОК</span> | Учитель начальных классов</div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#class-hours">Классные часы</a></li>
+                <li><a href="#teachers">Для учителей</a></li>
+                <li><a href="#parents">Для родителей</a></li>
+                <li><a href="#media">Медиатека</a></li>
+                <li><a href="#feedback">Обратная связь</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Главный контейнер -->
+    <main class="container" id="home">
+
+        <!-- Герой (главная страница) -->
+        <section class="hero">
+            <h1>Формирование исторической памяти<br>у младших школьников</h1>
+            <p>Методический ресурс для классных руководителей, студентов, методистов и родителей. Здесь вы найдете готовые сценарии классных часов, презентации, рабочие листы и рекомендации по воспитанию исторической памяти.</p>
+            <div class="quote">
+                «Народ, не знающий своего прошлого, не имеет будущего» — Михаил Ломоносов
+            </div>
+        </section>
+
+        <!-- Основные разделы (карточки) -->
+        <h2>Основные разделы сайта</h2>
+        <div class="section-grid">
+            <div class="section-card">
+                <h3>📚 Классные часы</h3>
+                <p>Готовые сценарии по темам: памятные даты, герои, символы России, семейная история, дети войны.</p>
+                <a href="#class-hours" class="btn">Перейти к материалам</a>
+            </div>
+            <div class="section-card">
+                <h3>🧑‍🏫 Для учителей</h3>
+                <p>Методические рекомендации, советы по организации воспитательной работы, полезные ссылки.</p>
+                <a href="#teachers" class="btn btn-outline">Подробнее</a>
+            </div>
+            <div class="section-card">
+                <h3>👪 Для родителей</h3>
+                <p>Консультации по воспитанию исторической памяти в семье, списки книг и фильмов для совместного просмотра.</p>
+                <a href="#parents" class="btn btn-outline">Советы родителям</a>
+            </div>
+            <div class="section-card">
+                <h3>🎬 Медиатека</h3>
+                <p>Презентации, видеоролики, аудиозаписи, изображения для проведения занятий.</p>
+                <a href="#media" class="btn btn-outline">Смотреть</a>
+            </div>
+        </div>
+
+        <!-- Раздел "Классные часы" с тематическими подразделами -->
+        <section id="class-hours" class="theme-section">
+            <h2>Классные часы по исторической памяти</h2>
+            <p>Материалы структурированы по тематическим блокам. Выберите интересующую тему:</p>
+
+            <!-- Табы (тематические подразделы) -->
+            <div class="theme-tabs">
+                <button class="theme-tab active" data-category="all">Все</button>
+                <button class="theme-tab" data-category="dates">Памятные даты</button>
+                <button class="theme-tab" data-category="heroes">Герои Отечества</button>
+                <button class="theme-tab" data-category="symbols">Символы России</button>
+                <button class="theme-tab" data-category="family">Моя семья в истории</button>
+                <button class="theme-tab" data-category="children">Дети войны</button>
+            </div>
+
+            <!-- Список материалов (классных часов) -->
+            <div id="materials-list">
+                <!-- Памятные даты -->
+                <div class="material-card" data-category="dates">
+                    <div class="material-info">
+                        <h4>День Победы: «Память в сердце»</h4>
+                        <p>Сценарий классного часа с презентацией и рабочим листом. 2-4 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Памятные даты</span>
+                            <span class="badge">Презентация</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <div class="material-card" data-category="dates">
+                    <div class="material-info">
+                        <h4>День народного единства: «Вместе мы сила»</h4>
+                        <p>Интерактивное занятие с элементами игры. 3-4 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Памятные даты</span>
+                            <span class="badge">Игра</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <!-- Герои -->
+                <div class="material-card" data-category="heroes">
+                    <div class="material-info">
+                        <h4>Былинные богатыри: защитники земли русской</h4>
+                        <p>Занятие с использованием былин и иллюстраций. 1-2 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Герои</span>
+                            <span class="badge">ИЗО</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <div class="material-card" data-category="heroes">
+                    <div class="material-info">
+                        <h4>Герои наших дней: участники СВО</h4>
+                        <p>Разговор о важном: современные герои. 3-4 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Герои</span>
+                            <span class="badge">Видео</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <!-- Символы -->
+                <div class="material-card" data-category="symbols">
+                    <div class="material-info">
+                        <h4>Герб, флаг, гимн: символы нашей Родины</h4>
+                        <p>Занятие с прослушиванием гимна, созданием аппликации флага. 1-2 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Символы</span>
+                            <span class="badge">Творчество</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <div class="material-card" data-category="symbols">
+                    <div class="material-info">
+                        <h4>Неофициальные символы России: матрешка, береза, медведь</h4>
+                        <p>Познавательный классный час с презентацией. 2-3 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Символы</span>
+                            <span class="badge">Культура</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <!-- Семья -->
+                <div class="material-card" data-category="family">
+                    <div class="material-info">
+                        <h4>Моя родословная: история семьи</h4>
+                        <p>Занятие-исследование с созданием семейного древа. 2-3 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Семья</span>
+                            <span class="badge">Проект</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <div class="material-card" data-category="family">
+                    <div class="material-info">
+                        <h4>Семейные традиции и реликвии</h4>
+                        <p>Классный час с элементами выставки. 3-4 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Семья</span>
+                            <span class="badge">Традиции</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <!-- Дети войны -->
+                <div class="material-card" data-category="children">
+                    <div class="material-info">
+                        <h4>Маленькие герои большой войны</h4>
+                        <p>Рассказы о детях-героях Великой Отечественной. 3-4 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Дети войны</span>
+                            <span class="badge">ВОВ</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+
+                <div class="material-card" data-category="children">
+                    <div class="material-info">
+                        <h4>Блокадный Ленинград: дети в осажденном городе</h4>
+                        <p>Урок мужества с дневниковыми записями. 4 класс.</p>
+                        <div class="material-meta">
+                            <span class="badge">Дети войны</span>
+                            <span class="badge">Блокада</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline">Скачать</a>
+                </div>
+            </div>
+
+            <p style="margin-top: 1.5rem;"><em>Все материалы соответствуют ФГОС НОО и Примерной программе воспитания. Соблюдены авторские права.</em></p>
+        </section>
+
+        <!-- Раздел для учителей -->
+        <section id="teachers" class="theme-section" style="background-color: #f5f7fa; padding: 2rem; border-radius: 12px;">
+            <h2>Для учителей начальных классов</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div>
+                    <h3>Методические рекомендации</h3>
+                    <ul style="list-style-type: none;">
+                        <li style="margin-bottom: 1rem;">📘 Как провести классный час о войне: возрастные особенности</li>
+                        <li style="margin-bottom: 1rem;">📗 Использование рабочих листов на занятиях по истории</li>
+                        <li style="margin-bottom: 1rem;">📙 Список литературы для учителя по воспитанию исторической памяти</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Полезные ссылки</h3>
+                    <ul style="list-style-type: none;">
+                        <li style="margin-bottom: 1rem;">🔗 Портал "Память народа"</li>
+                        <li style="margin-bottom: 1rem;">🔗 Российское военно-историческое общество</li>
+                        <li style="margin-bottom: 1rem;">🔗 Всероссийский проект "Без срока давности"</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Раздел для родителей -->
+        <section id="parents" class="theme-section">
+            <h2>Родителям: воспитываем историческую память в семье</h2>
+            <div class="section-grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="section-card">
+                    <h3>📖 Что почитать с детьми</h3>
+                    <p>Список книг о войне для младших школьников (с аннотациями).</p>
+                    <a href="#" class="btn btn-outline">Скачать список</a>
+                </div>
+                <div class="section-card">
+                    <h3>🎥 Фильмы для семейного просмотра</h3>
+                    <p>Подборка советских и российских фильмов о войне, доступных детям.</p>
+                    <a href="#" class="btn btn-outline">Смотреть подборку</a>
+                </div>
+            </div>
+            <div style="background-color: #e9f0f5; padding: 1.5rem; border-radius: 12px; margin-top: 1rem;">
+                <h3>Консультация: "Как рассказать ребенку о войне"</h3>
+                <p>Рекомендации психологов и педагогов: говорите с детьми о важном просто и честно.</p>
+            </div>
+        </section>
+
+        <!-- Медиатека -->
+        <section id="media" class="theme-section">
+            <h2>Медиатека</h2>
+            <p>Презентации, видео, аудио для ваших занятий.</p>
+            <div class="media-grid">
+                <div class="media-item">
+                    <div class="media-preview">🖼️</div>
+                    <div class="media-caption">Презентация "День Победы"</div>
+                </div>
+                <div class="media-item">
+                    <div class="media-preview">🎬</div>
+                    <div class="media-caption">Видеоролик "Дети войны"</div>
+                </div>
+                <div class="media-item">
+                    <div class="media-preview">🎵</div>
+                    <div class="media-caption">Песни военных лет</div>
+                </div>
+                <div class="media-item">
+                    <div class="media-preview">📄</div>
+                    <div class="media-caption">Рабочие листы (комплект)</div>
+                </div>
+                <div class="media-item">
+                    <div class="media-preview">🖼️</div>
+                    <div class="media-caption">Символы России (карточки)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Обратная связь -->
+        <section id="feedback" class="theme-section">
+            <h2>Обратная связь</h2>
+            <p>Поделитесь опытом, задайте вопрос, предложите тему для нового классного часа.</p>
+            <div class="feedback-form">
+                <form id="feedbackForm">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Например: Анна Ивановна">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email (для ответа)</label>
+                        <input type="email" id="email" name="email" placeholder="teacher@school.ru">
+                    </div>
+                    <div class="form-group">
+                        <label for="role">Вы</label>
+                        <select id="role" name="role">
+                            <option>Учитель начальных классов</option>
+                            <option>Студент педагогического вуза</option>
+                            <option>Методист</option>
+                            <option>Родитель</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Напишите ваш вопрос или предложение..."></textarea>
+                    </div>
+                    <button type="submit" class="btn">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта (футер) -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h4 style="color: #ffd966;">О проекте</h4>
+                <p>Сайт создан в рамках выпускной квалификационной работы. Цель — аккумуляция и систематизация методических разработок по формированию исторической памяти у младших школьников.</p>
+            </div>
+            <div>
+                <h4 style="color: #ffd966;">Разделы</h4>
+                <ul style="list-style: none;">
+                    <li><a href="#class-hours" style="color: #bdc9d4; text-decoration: none;">Классные часы</a></li>
+                    <li><a href="#teachers" style="color: #bdc9d4; text-decoration: none;">Учителям</a></li>
+                    <li><a href="#parents" style="color: #bdc9d4; text-decoration: none;">Родителям</a></li>
+                    <li><a href="#media" style="color: #bdc9d4; text-decoration: none;">Медиатека</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="color: #ffd966;">Контакты</h4>
+                <p>По вопросам сотрудничества: teacher@histmemory.ru</p>
+                <p>Все материалы защищены авторским правом. При использовании ссылка на источник обязательна.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 | Проект "Историческая память в начальной школе"
+        </div>
+    </footer>
+
+    <!-- Подключение JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
